@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing speed tester</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="typing.jpg" type="image/jpg">
+</head>
+
+<body>
+<header>
+    <h1>Typing Speed Tester</h1>
+</header>
+<div class="main">
+    <div class="score-board">
+        <h2>Recent scores</h2>
+        <div class="scoreCount">
+            <!--All the p element goes here recent 5 test score storage.-->
+        </div>
+        <button class="reset">Reset</button>
+    </div>
+    <div class="display">
+        <div class="description">
+            <h2>Description!!!</h2>
+            <p>Test your typing speed with our strict accuracy challenge.
+                <ul>
+                <li><b>Rules:</b> You cannot use backspace to correct mistakes. After making an error,
+                     you must type the correct letter to proceed. You can restart the test at any time.</li>
+                </ul>
+                This version features 20 different sentences. Good luck!
+            </p>
+            <button class="start">Start</button>
+        </div>
+
+        <div class="test-display">
+            <h2>Start Typing!</h2>
+            <div class="timer">
+                <p class="minutes">00</p>
+                <p>:</p>
+                <p class="seconds">00</p>
+            </div>
+            <div class="sentence">
+                <p></p>
+            </div>
+            <button class="restart">Restart</button>
+        </div>
+
+        <div class="result">
+            <h2>Typing Test Complete</h2>
+            <p>Your speed was 66 WPM with 97% accuracy!</p>
+            <button class="take-again">Retake</button>
+        </div>
+    </div>
+</div>
+</body>
+</html>
