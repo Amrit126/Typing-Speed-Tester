@@ -1,6 +1,6 @@
 # Typing Speed Tester
 ## Name: TST(Typing Speed Tester)
-## Link: [Live Page]()
+## Link: [Live Page](https://tst-steel.vercel.app/)
 
 A simple typing speed tester featuring 20 different medium length sentences.
 This site doesn't allow backspace during test and force the user to be accurate
